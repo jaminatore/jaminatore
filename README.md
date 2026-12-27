@@ -7,15 +7,13 @@ Software engineer at TJX and Athens. I build backend systems and applied machine
 ## Work
 
 - **TJX**: order management and store systems in C#, SQL, and WPF. Cut admin cart search from 3.0s to 1.5s.
-- **Athens**: AI practice exams and study tools for university students. [![Athens website](assets/website.svg)](https://www.athenslabs.ai)
+- **[Athens](https://www.athenslabs.ai)**: AI practice exams and study tools for university students.
 
 ## Projects
 
-- **Headcount**: classroom attendance with QR codes that change every few seconds. Built with Aidan Cuccaro. [![Headcount code](assets/code.svg)](https://github.com/jaminatore/head-count)
-- **Human or AI?**: a nine-model classifier that detects AI-written text, 0.986 AUROC. Built by a team of three. [![Human or AI code](assets/code.svg)](https://github.com/jaminatore/human-or-ai-submissions/tree/main/submissions/team-35)
+- **[Headcount](https://github.com/jaminatore/head-count)**: classroom attendance with QR codes that change every few seconds. Built with Aidan Cuccaro.
+- **[Human or AI?](https://github.com/jaminatore/human-or-ai-submissions/tree/main/submissions/team-35)**: a nine-model classifier that detects AI-written text, 0.986 AUROC. Built by a team of three.
 
 ## UMass Amherst projects
 
-[![Memory allocator](assets/memory-allocator.svg)](https://github.com/jaminatore/low-level-memory-allocator)
-[![Banking system](assets/banking-system.svg)](https://github.com/jaminatore/banking-system)
-[![Reliable transfer](assets/reliable-transfer.svg)](https://github.com/jaminatore/reliable-transfer-simulator)
+[Memory allocator](https://github.com/jaminatore/low-level-memory-allocator) · [Banking system](https://github.com/jaminatore/banking-system) · [Reliable transfer](https://github.com/jaminatore/reliable-transfer-simulator)
