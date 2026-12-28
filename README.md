@@ -2,7 +2,7 @@
 
 Software engineer at TJX and Athens. I build backend systems and applied machine learning projects.
 
-[![Website](assets/personal-site.svg)](https://zhitong.org) [![LinkedIn](assets/linkedin.svg)](https://www.linkedin.com/in/zhitong-liu) [![Email](assets/email.svg)](mailto:zhitongliu21@gmail.com)
+[![Website](assets/button-website.svg)](https://zhitong.org) [![LinkedIn](assets/linkedin.svg)](https://www.linkedin.com/in/zhitong-liu) [![Email](assets/button-email.svg)](mailto:zhitongliu21@gmail.com)
 
 ## Work
 
