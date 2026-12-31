@@ -6,8 +6,8 @@ Software engineer at TJX and Athens. I build backend systems and applied machine
 
 ## Work
 
-- **TJX**: order management and store systems in C#, SQL, and WPF. Cut admin cart search from 3.0s to 1.5s.
-- **[Athens](https://www.athenslabs.ai)**: AI practice exams and study tools for university students.
+- **TJX**: order management and store systems in C#, SQL, and WPF.
+- **[Athens](https://www.athenslabs.ai)**: AI tooling for university students and professors.
 
 ## Projects
 
